@@ -5,7 +5,7 @@ const DefaultLayout = () => import("./DefaultLayout.vue");
 const Error404View = () => import("./routes/Error404View.vue");
 const PlayerView = () => import("./routes/PlayerView.vue");
 const StudioView = () => import("./routes/StudioView.vue");
-const Submissions = () => import("./routes/Submissions.vue");
+const Media = () => import("./routes/Media.vue");
 const UserCharacters = () => import("./routes/UserCharacters.vue");
 const UserMovies = () => import("./routes/UserMovies.vue");
 const UserStudioAssets = () => import("./routes/UserStudioAssets.vue");
@@ -91,17 +91,17 @@ const routes:RouteRecordRaw[] = [
 		},
 	},
 	{
-		path: "/submissions",
+		path: "/media",
 		component: DefaultLayout,
 		children: [
 			{
-				name: "submissions",
+				name: "media",
 				path: "",
-				component: Submissions,
+				component: Media,
 			},
 		],
 		meta: {
-			title: "Submissions"
+			title: "Media"
 		},
 	},
 	{

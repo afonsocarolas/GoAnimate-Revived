@@ -598,9 +598,9 @@ defineExpose({ slideMode, width });
 				</RouterLink>
 			</li>
 			<li class="link">
-				<RouterLink to="/submissions">
+				<RouterLink to="/media">
 					<i class="ico play"></i>
-					<div class="link_text">Submissions</div>
+					<div class="link_text">Media</div>
 				</RouterLink>
 			</li>
 			<li class="link">

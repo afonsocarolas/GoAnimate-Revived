@@ -121,7 +121,7 @@ import openPlayerWindow from "../utils/openPlayerWindow";
 
 /**
  * a submission is a video from the user's library that they
- * have submitted to the submissions board
+ * have submitted to the Media board
  */
 interface Submission {
 	movieId: string,
@@ -132,7 +132,7 @@ interface Submission {
 
 const STORAGE_KEY = "goanimate_revived_submissions";
 
-const navbarEntries = [{ path: "/submissions", title: "Submissions" }];
+const navbarEntries = [{ path: "/media", title: "Media" }];
 const submissions = ref<Submission[]>([]);
 const userMovies = ref<Movie[]>([]);
 const selectedMovie = ref("");
@@ -207,7 +207,7 @@ onMounted(() => {
 		<div class="page_contents">
 			<div class="submissions">
 				<h2>Submit a video</h2>
-				<p class="intro">Pick one of your videos to show it on the Submissions board.</p>
+				<p class="intro">Pick one of your videos to show it on the Media board.</p>
 				<div class="toolbar">
 					<select v-model="selectedMovie">
 						<option value="" disabled>
@@ -225,7 +225,7 @@ onMounted(() => {
 					<Button primary @click="submit">Submit</Button>
 				</div>
 
-				<h2>Submissions</h2>
+				<h2>Media</h2>
 				<div class="grid">
 					<div v-for="sub in submissions" :key="sub.movieId" class="card">
 						<img
@@ -239,7 +239,7 @@ onMounted(() => {
 						</div>
 						<div class="actions">
 							<button @click="openPlayerWindow(sub.movieId)"><i class="ico play"></i> Play</button>
-							<button @click="unsubmit(sub.movieId)" title="Remove from Submissions"><i class="ico trash"></i></button>
+							<button @click="unsubmit(sub.movieId)" title="Remove from Media"><i class="ico trash"></i></button>
 						</div>
 					</div>
 				</div>
