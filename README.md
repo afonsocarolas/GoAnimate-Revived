@@ -5,11 +5,11 @@
   <br/>
 </div>
 
-GoAnimate Revived is a fork of Wrapper: Offline 2.1.0 that brings back the GoAnimate look and the classic **Submissions** tab, featuring Caillou Perkyshitz. Like Wrapper: Offline, it runs the legacy GoAnimate editor and themes entirely on your own computer.
+GoAnimate Revived is a fork of Wrapper: Offline 2.1.0 that brings back the GoAnimate look and the classic **Submissions** tab. Like Wrapper: Offline, it runs the legacy GoAnimate editor and themes entirely on your own computer.
 
 ### What's different from Wrapper: Offline 2.1.0
 - GoAnimate Revived branding, logo and app icon
-- A **Submissions** tab in the sidebar: a featured Caillou Perkyshitz submission, and a board where you can submit your own videos, play them and remove them
+- A **Submissions** tab in the sidebar: a board where you can submit your own videos, play them and remove them
 
 ## Downloads / Installation
 To run GoAnimate Revived, download the [latest release](https://github.com/afonsocarolas/GoAnimate-Revived/releases) (or build it yourself, see Development below). The installation process is pretty straightforward; you extract the archive and run the executable inside.

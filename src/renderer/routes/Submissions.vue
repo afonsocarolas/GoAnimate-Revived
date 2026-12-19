@@ -13,49 +13,6 @@
 	margin: 0 0 16px;
 }
 
-/* featured */
-.featured {
-	background: linear-gradient(110deg, #ff8a1f 0%, #f26d00 55%, #c95600 100%);
-	border-radius: 10px;
-	box-shadow: 0 3px 10px #0002;
-	color: #fff;
-	display: flex;
-	align-items: center;
-	gap: 18px;
-	margin-bottom: 26px;
-	padding: 16px 20px;
-}
-.featured .avatar {
-	background: #fff;
-	border-radius: 50%;
-	color: #f26d00;
-	flex-shrink: 0;
-	font-size: 34px;
-	font-weight: bold;
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	width: 84px;
-	height: 84px;
-}
-.featured .badge {
-	background: #0003;
-	border-radius: 3px;
-	font-size: 11px;
-	font-weight: bold;
-	letter-spacing: 0.5px;
-	padding: 2px 6px;
-	text-transform: uppercase;
-}
-.featured h3 {
-	font-size: 24px;
-	margin: 6px 0 4px;
-}
-.featured p {
-	margin: 0;
-	opacity: 0.95;
-}
-
 /* toolbar */
 .toolbar {
 	display: flex;
@@ -95,15 +52,6 @@
 	object-fit: cover;
 	width: 100%;
 	aspect-ratio: 16 / 9;
-}
-.card .thumb.placeholder {
-	background: linear-gradient(135deg, #ff8a1f, #c95600);
-	color: #fff;
-	font-size: 28px;
-	font-weight: bold;
-	display: flex;
-	align-items: center;
-	justify-content: center;
 }
 .card .info {
 	padding: 8px 10px;
@@ -182,13 +130,6 @@ interface Submission {
 	submittedAt: string,
 }
 
-/** the featured submission shown at the top of the page */
-const featured = {
-	name: "Caillou Perkyshitz",
-	author: "GoAnimate Revived",
-	description: "The submission that started it all! Caillou Perkyshitz is back on the Submissions board, just like the old days.",
-};
-
 const STORAGE_KEY = "goanimate_revived_submissions";
 
 const navbarEntries = [{ path: "/submissions", title: "Submissions" }];
@@ -262,19 +203,9 @@ onMounted(() => {
 
 <template>
 	<div>
-		<Navbar :entries="navbarEntries" :count="submissions.length + 1"/>
+		<Navbar :entries="navbarEntries" :count="submissions.length"/>
 		<div class="page_contents">
 			<div class="submissions">
-				<div class="featured">
-					<div class="avatar">CP</div>
-					<div>
-						<span class="badge">Featured submission</span>
-						<h3>{{ featured.name }}</h3>
-						<p>{{ featured.description }}</p>
-						<p><small>Submitted by {{ featured.author }}</small></p>
-					</div>
-				</div>
-
 				<h2>Submit a video</h2>
 				<p class="intro">Pick one of your videos to show it on the Submissions board.</p>
 				<div class="toolbar">
@@ -296,13 +227,6 @@ onMounted(() => {
 
 				<h2>Submissions</h2>
 				<div class="grid">
-					<div class="card">
-						<div class="thumb placeholder">CP</div>
-						<div class="info">
-							<div class="title">{{ featured.name }}</div>
-							<div class="meta">by {{ featured.author }} &bull; Featured</div>
-						</div>
-					</div>
 					<div v-for="sub in submissions" :key="sub.movieId" class="card">
 						<img
 							class="thumb"
@@ -320,7 +244,7 @@ onMounted(() => {
 					</div>
 				</div>
 				<p v-if="submissions.length == 0" class="empty">
-					No one else has submitted a video yet. Be the first!
+					No one has submitted a video yet. Be the first!
 				</p>
 			</div>
 		</div>
