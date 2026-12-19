@@ -1,5 +1,5 @@
 /*
-Wrapper: Offline
+GoAnimate Revived (a fork of Wrapper: Offline)
 License: MIT
 */
 

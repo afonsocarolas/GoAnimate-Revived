@@ -88,7 +88,7 @@ onMounted(() => {
 <template>
 	<RouterView/>
 	<noscript id="noscript">
-		<h1>Wrapper: Offline</h1>
+		<h1>GoAnimate Revived</h1>
 		<h2>JavaScript Required</h2>
 		<p>This page requires JavaScript to function.</p>
 	</noscript>
