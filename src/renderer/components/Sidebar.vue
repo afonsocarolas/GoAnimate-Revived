@@ -379,7 +379,7 @@ import SettingsModal from "./settings/SettingsModal.vue";
 import useListStore from "../composables/useListStore";
 import useLocalSettings from "../composables/useLocalSettings";
 import useTempStorage from "../composables/useTempStorage";
-import { wrapperVer } from "../utils/AppInit";
+import { appVer } from "../utils/AppInit";
 
 const charInput = useTemplateRef("char-input");
 const movieInput = useTemplateRef("movie-input");
@@ -635,7 +635,7 @@ defineExpose({ slideMode, width });
 					<div class="link_text">Settings</div>
 				</button>
 			</li>
-			<span id="wrapper_ver">{{ wrapperVer }}</span>
+			<span id="wrapper_ver">{{ appVer }}</span>
 		</ul>
 		<div
 			v-if="!slideMode.enabled"

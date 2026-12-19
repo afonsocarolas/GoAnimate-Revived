@@ -10,6 +10,7 @@ process.env.VITE_SWF_URL = config.SWF_URL;
 process.env.VITE_STORE_URL = config.STORE_URL;
 process.env.VITE_CLIENT_URL = config.CLIENT_URL;
 process.env.VITE_WRAPPER_VER = config.WRAPPER_VER;
+process.env.VITE_APP_VER = config.APP_VER;
 
 export default defineConfig({
 	base: "",

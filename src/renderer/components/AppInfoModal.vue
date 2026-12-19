@@ -28,7 +28,7 @@
 <script setup lang="ts">
 import Button from "./controls/Button.vue";
 import Popup from "./Popup.vue";
-import { wrapperVer } from "../utils/AppInit";
+import { appVer } from "../utils/AppInit";
 import { onMounted, onUnmounted } from "vue";
 
 const emit = defineEmits<{
@@ -65,7 +65,7 @@ onUnmounted(() => {
 				<img src="/img/logo_icon.png"/>
 				<div>
 					<h1>GoAnimate Revived</h1>
-					<h3>Version {{ wrapperVer }}</h3>
+					<h3>Version {{ appVer }}</h3>
 
 					<p>GoAnimate Revived is a fork of Wrapper: Offline 2.1.0.<br/>All original code is<br/>
 						distributed under the MIT license.</p>

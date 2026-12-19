@@ -19,5 +19,6 @@
 	"LOG_FOLDER": "./_LOGS",
 	"SAVED_FOLDER": "./_SAVED",
 	
-	"WRAPPER_VER": "2.1.0"
+	"WRAPPER_VER": "2.1.0",
+	"APP_VER": "2.1.1"
 }

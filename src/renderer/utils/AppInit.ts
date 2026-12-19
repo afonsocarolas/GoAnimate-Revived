@@ -32,6 +32,7 @@ export const swfUrlBase = staticServer + staticPaths.swfUrl;
 //@ts-pmo
 //@ts-ignore
 export const wrapperVer = import.meta.env.VITE_WRAPPER_VER;
+export const appVer = import.meta.env.VITE_APP_VER;
 
 /**
  * converts an object to a query string
