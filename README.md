@@ -1,16 +1,21 @@
 <div class="head" align="center">
-  <h1>Wrapper: Offline</h1>
-  <p><b>This project is not affiliated with or endorsed by GoAnimate Inc., or their product, Vyond. Wrapper: Offline is a decentralized, open-source initiative developed exclusively for archival purposes. It operates on a non-profit basis and does not accept any form of donations.</b></p>
+  <img src="public/img/logo_full.png" alt="GoAnimate Revived" width="600"/>
+  <h1>GoAnimate Revived</h1>
+  <p><b>This project is not affiliated with or endorsed by GoAnimate Inc., or their product, Vyond. GoAnimate Revived is a fan-made, non-profit fork of <a href="https://github.com/wrapper-offline/wrapper-offline">Wrapper: Offline</a> 2.1.0, made for archival and fun.</b></p>
   <br/>
 </div>
 
-Wrapper: Offline is a program designed to provide readily obtainable, irrevocable access to GoAnimate's retired assets in the modern era. It achieves this by replicating the original API and asset servers entirely on the user's computer while providing a simplistic frontend to interact with them. This project is important for archival purposes, as the ability to use the legacy GoAnimate editor and themes would be far trickier without it.
+GoAnimate Revived is a fork of Wrapper: Offline 2.1.0 that brings back the GoAnimate look and the classic **Submissions** tab, featuring Caillou Perkyshitz. Like Wrapper: Offline, it runs the legacy GoAnimate editor and themes entirely on your own computer.
+
+### What's different from Wrapper: Offline 2.1.0
+- GoAnimate Revived branding, logo and app icon
+- A **Submissions** tab in the sidebar: a featured Caillou Perkyshitz submission, and a board where you can submit your own videos, play them and remove them
 
 ## Downloads / Installation
-To run Wrapper: Offline, you must first download the [latest release](https://github.com/wrapper-offline/wrapper-offline/releases/tag/v2.0.1). The installation process is pretty straightforward; you extract the archive and run the executable inside.
+To run GoAnimate Revived, download the [latest release](https://github.com/afonsocarolas/GoAnimate-Revived/releases) (or build it yourself, see Development below). The installation process is pretty straightforward; you extract the archive and run the executable inside.
 
 ## Updates & Support
-For support, the first thing you should do is to [read through our wiki](https://github.com/wrapper-offline/wrapper-offline/wiki), as it most likely has what you want to know. Alternatively, if you can't find what you need, you can join the [Discord server](https://discord.gg/Kf7BzSw). Joining the server is recommended, as there is a whole community that can help you out.
+For issues with GoAnimate Revived, open an issue on [this repository](https://github.com/afonsocarolas/GoAnimate-Revived/issues). Most general questions are answered in the [Wrapper: Offline wiki](https://github.com/wrapper-offline/wrapper-offline/wiki).
 
 ## Development
 To run Offline with a development server, run the following under the root folder of Offline:
@@ -40,6 +45,7 @@ These are unaffiliated people that they haven't directly done anything for the p
 
 Name | Contribution
 ---- | ----
+[Wrapper: Offline](https://github.com/wrapper-offline/wrapper-offline) | The project this is forked from (v2.1.0)
 [Vyond](https://vyond.com) | Creators of the themes we love
 [VisualPlugin](https://github.com/Windows81) | GoAnimate Wrapper, character dump
 [It'sJay](https://github.com/PoleyMagik) | Asset store archive, client modifications

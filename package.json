@@ -1,5 +1,5 @@
 {
-	"name": "wrapper-offline",
+	"name": "goanimate-revived",
 	"description": "A Node.js app which communicates with a web server to run the LVM",
 	"version": "2.1.0",
 	"homepage": "https://discord.gg/Kf7BzSw",
@@ -57,10 +57,10 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/Wrapper-Offline/Wrapper-Offline.git"
+		"url": "git+https://github.com/afonsocarolas/GoAnimate-Revived.git"
 	},
-	"author": "Wrapper: Offline",
+	"author": "GoAnimate Revived",
 	"bugs": {
-		"url": "https://github.com/Wrapper-Offline/Wrapper-Offline/issues"
+		"url": "https://github.com/afonsocarolas/GoAnimate-Revived/issues"
 	}
 }

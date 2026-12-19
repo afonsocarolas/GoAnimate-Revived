@@ -241,7 +241,7 @@ onMounted(loadWatermarks);
 				watermark: true,
 				checked: defaultWm == '0vTLbQy9hG7k'
 			}" @click="wm_click('0vTLbQy9hG7k')">
-				<img class="thumbnail" src="/img/logo.svg"/>
+				<img class="thumbnail" src="/img/logo_full.png"/>
 			</div>
 			<div v-for="wm in watermarks" :class="{
 				watermark: true,

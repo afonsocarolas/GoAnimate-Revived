@@ -58,16 +58,16 @@ onUnmounted(() => {
 <template>
 	<div class="app_info_modal">
 		<Popup class="app_info_popup">
-			<template #small-heading>Wrapper: Offline</template>
-			<template #large-heading>About Wrapper</template>
+			<template #small-heading>GoAnimate Revived</template>
+			<template #large-heading>About GoAnimate Revived</template>
 
 			<div class="about">
-				<img src="/img/logo_icon.svg"/>
+				<img src="/img/logo_icon.png"/>
 				<div>
-					<h1>Wrapper: Offline</h1>
+					<h1>GoAnimate Revived</h1>
 					<h3>Version {{ wrapperVer }}</h3>
 
-					<p>All original code written for Wrapper: Offline is<br/>
+					<p>GoAnimate Revived is a fork of Wrapper: Offline 2.1.0.<br/>All original code is<br/>
 						distributed under the MIT license.</p>
 					
 					<div class="links">

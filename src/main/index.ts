@@ -51,7 +51,7 @@ switch (process.platform) {
 		break;
 	}
 	default: {
-		throw new Error("You are running Wrapper: Offline on an unsupported platform.");
+		throw new Error("You are running GoAnimate Revived on an unsupported platform.");
 	}
 }
 app.commandLine.appendSwitch("ppapi-flash-path", join(__dirname, pluginName));
@@ -65,7 +65,7 @@ const createWindow = () => {
 	mainWindow = new BrowserWindow({
 		width: 1200,
 		height: 700,
-		title: "Wrapper: Offline",
+		title: "GoAnimate Revived",
 		icon: join(__dirname, "app/favicon.ico"),
 		webPreferences: {
 			preload: join(__dirname, "preload.js"),
@@ -101,7 +101,7 @@ async function openFaq() {
 	await shell.openExternal("https://github.com/wrapper-offline/wrapper-offline/wiki/FAQ");
 }
 async function openGitHub() {
-	await shell.openExternal("https://github.com/wrapper-offline/wrapper-offline");
+	await shell.openExternal("https://github.com/afonsocarolas/GoAnimate-Revived");
 }
 async function openDataFolder() {
 	await shell.openPath(Directories.userData);

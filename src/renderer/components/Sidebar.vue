@@ -33,15 +33,18 @@ logo container
 	transition: 0.205s var(--slide-anim);
 	pointer-events: none;
 	position: absolute;
-	left: calc(50% - calc(175px / 2));
+	left: calc(50% - calc(41px / 2));
+	top: 4px;
 	height: 41px;
+	opacity: 0;
 }
 .app_sidebar #logo_container #logo_wordmark {
 	transition: 0.205s var(--slide-anim);
 	pointer-events: none;
 	position: absolute;
-	left: calc(50% - calc(175px / 2));
-	height: 41px;
+	left: calc(50% - calc(200px / 2));
+	top: calc(50% - calc(200px * 135 / 1006 / 2));
+	width: 200px;
 }
 
 /**
@@ -300,6 +303,7 @@ width below 200px
 }
 .app_sidebar.logo_collapsed #logo_container #logo_icon {
 	left: calc(50% - calc(41px / 2));
+	opacity: 1;
 }
 .app_sidebar.logo_collapsed #logo_container #logo_wordmark {
 	opacity: 0;
@@ -553,9 +557,9 @@ defineExpose({ slideMode, width });
 		width: width + 'px'
 	}">
 		<div id="logo_container" :style="{width:width + 'px'}">
-			<div class="logo_btn" @click="openAppInfo" title="About Wrapper: Offline">
-				<img id="logo_icon" src="/img/logo_icon.svg" alt="Candy"/>
-				<img id="logo_wordmark" src="/img/logo_wordmark.svg" alt="Wrapper: Offline"/>
+			<div class="logo_btn" @click="openAppInfo" title="About GoAnimate Revived">
+				<img id="logo_icon" src="/img/logo_icon.png" alt="GoAnimate Revived"/>
+				<img id="logo_wordmark" src="/img/logo_wordmark.png" alt="GoAnimate Revived"/>
 			</div>
 		</div>
 		<ul>
@@ -594,6 +598,12 @@ defineExpose({ slideMode, width });
 				</RouterLink>
 			</li>
 			<li class="link">
+				<RouterLink to="/submissions">
+					<i class="ico play"></i>
+					<div class="link_text">Submissions</div>
+				</RouterLink>
+			</li>
+			<li class="link">
 				<RouterLink to="/assets">
 					<i class="ico cloud"></i>
 					<div class="link_text">Your Library</div>
@@ -611,7 +621,7 @@ defineExpose({ slideMode, width });
 						</a>
 					</li>
 					<div class="divider"></div>
-					<li class="link" title="Need help with Wrapper? Chat with our community on Discord!">
+					<li class="link" title="Need help with GoAnimate Revived? Chat with our community on Discord!">
 						<a href="javascript:window.appWindow.openDiscord();">
 							<i class="ico speech"></i>
 							<div class="link_text">Discord</div>
@@ -619,7 +629,7 @@ defineExpose({ slideMode, width });
 					</li>
 				</ul>
 			</li>
-			<li class="link" title="Configure Wrapper">
+			<li class="link" title="Configure GoAnimate Revived">
 				<button @click="openSettings">
 					<i class="ico cog"></i>
 					<div class="link_text">Settings</div>

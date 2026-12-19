@@ -5,6 +5,7 @@ const DefaultLayout = () => import("./DefaultLayout.vue");
 const Error404View = () => import("./routes/Error404View.vue");
 const PlayerView = () => import("./routes/PlayerView.vue");
 const StudioView = () => import("./routes/StudioView.vue");
+const Submissions = () => import("./routes/Submissions.vue");
 const UserCharacters = () => import("./routes/UserCharacters.vue");
 const UserMovies = () => import("./routes/UserMovies.vue");
 const UserStudioAssets = () => import("./routes/UserStudioAssets.vue");
@@ -90,6 +91,20 @@ const routes:RouteRecordRaw[] = [
 		},
 	},
 	{
+		path: "/submissions",
+		component: DefaultLayout,
+		children: [
+			{
+				name: "submissions",
+				path: "",
+				component: Submissions,
+			},
+		],
+		meta: {
+			title: "Submissions"
+		},
+	},
+	{
 		path: "/:pathMatch(.*)*",
 		component: DefaultLayout,
 		children: [
@@ -106,7 +121,7 @@ const router = createRouter({
 });
 router.beforeEach((to) => {
 	const title = to.meta.title as string;
-	const titleBase = "Wrapper: Offline";
+	const titleBase = "GoAnimate Revived";
 	if (title) {
 		document.title = `${title} - ${titleBase}`;
 	} else {
