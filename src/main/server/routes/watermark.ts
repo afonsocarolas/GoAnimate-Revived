@@ -134,13 +134,12 @@ group.route("POST", "/goapi/getMovieInfo/", (req, res) => {
 	const wId = movie.data.watermark;
 	res.setHeader("Content-Type", "application/xml");
 	res.end(`${XML_HEADER}<watermarks>${
-		typeof wId == "undefined" ?
-			// no watermark set, use the GoAnimate Revived watermark
-			`<watermark>${url}/watermarks/${APP_WATERMARK_ID}</watermark>` : wId == "0vTLbQy9hG7k" ?
-				// default watermark
-				"" :
-				// custom watermark
-				`<watermark>${url}/watermarks/${wId}</watermark>`
+		typeof wId == "undefined" || wId == "0vTLbQy9hG7k" ?
+			// no watermark set, or the app watermark: the player's built-in
+			// one is the Wrapper: Offline logo, so use GoAnimate Revived's
+			`<watermark>${url}/watermarks/${APP_WATERMARK_ID}</watermark>` :
+			// custom watermark
+			`<watermark>${url}/watermarks/${wId}</watermark>`
 	}</watermarks>`);
 });
 
