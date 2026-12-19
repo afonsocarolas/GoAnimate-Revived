@@ -1,5 +1,7 @@
 import { createReadStream, ReadStream } from "fs";
 import Database from "../../storage/database.js";
+import Directories from "../../storage/directories.js";
+import { join } from "path";
 import fileTypes from "../data/allowed_file_types.json";
 import { extensions, FileExtension, fromFile, mimeTypes } from "file-type";
 import { Group } from "@octanuary/httpz";
@@ -13,6 +15,10 @@ type S = ReadStream | sharp.Sharp;
 const url = `${process.env.API_SERVER_HOST}:${process.env.API_SERVER_PORT}`;
 const XML_HEADER = process.env.XML_HEADER;
 const group = new Group();
+
+/** built-in GoAnimate Revived watermark, used for videos without one */
+const APP_WATERMARK_ID = "goanimate_revived.png";
+const APP_WATERMARK_FILE = "goanimate_revived_watermark.png";
 
 /*
 just some helpful information
@@ -94,6 +100,11 @@ group.route("GET", /^\/watermarks\/([\S]*)$/, (req, res) => {
 	if (!id) {
 		return res.status(400).end();
 	}
+	if (id == APP_WATERMARK_ID) {
+		res.setHeader("Content-Type", "image/png");
+		createReadStream(join(Directories.static, APP_WATERMARK_FILE)).pipe(res);
+		return;
+	}
 
 	try {
 		const ext = (id.split(".")[1] || "xml") as FileExtension;
@@ -124,8 +135,8 @@ group.route("POST", "/goapi/getMovieInfo/", (req, res) => {
 	res.setHeader("Content-Type", "application/xml");
 	res.end(`${XML_HEADER}<watermarks>${
 		typeof wId == "undefined" ?
-			// no watermark
-			`<watermark style="octanuary"/>` : wId == "0vTLbQy9hG7k" ?
+			// no watermark set, use the GoAnimate Revived watermark
+			`<watermark>${url}/watermarks/${APP_WATERMARK_ID}</watermark>` : wId == "0vTLbQy9hG7k" ?
 				// default watermark
 				"" :
 				// custom watermark
